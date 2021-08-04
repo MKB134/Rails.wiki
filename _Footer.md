@@ -1,1 +1,1 @@
-https://github.com/RubyRockstar/Rails.wiki.git
+ER Diagram
